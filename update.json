@@ -1,8 +1,12 @@
 {
-  "version": "3.8.2",
-  "url": "https://raw.githubusercontent.com/Kyuno97/forbidden-memories-remastered/main/Forbidden-Memories-Remastered-3.8.2.zip",
+  "version": "4.0.0",
+  "url": "https://raw.githubusercontent.com/Kyuno97/forbidden-memories-remastered/main/Forbidden-Memories-Remastered-4.0.0.zip",
   "notes": [
-    "Neue Versionen kommen über den Mod-Manager des Spiels. Dort lässt sich „Update automatically“ einschalten."
+    "Läuft jetzt allein: Modus, Kampagne, Startdeck, Card Shop, Packs und alle Regeln stecken in dieser Mod. Die Mod „Forbidden Memories“ kannst du entfernen.",
+    "Übernahme: Ist die andere Mod entfernt, bietet das Hauptmenü beim nächsten Start an, deinen Spielstand zu übernehmen. Der alte Stand bleibt unverändert liegen.",
+    "Zwölf neue Pack-Bilder als Folienbeutel mit Szenen aus Forbidden Memories.",
+    "„New Run“ startet immer ein Forbidden-Memories-Spiel. Laufende normale Runs bleiben erhalten.",
+    "Vor Boss-Duellen fehlt der Knopf REROLL: Der Gegner steht in dieser Kampagne fest."
   ],
-  "sha256": "334b5f667eff3a737b8ee7bb6f1839a40b2e50f3315f4f0295c0a93aa9c7150c"
+  "sha256": "d6c74e0bc5a885454933f964818ab14f3800adfa424b7afb604aabe7147ec814"
 }

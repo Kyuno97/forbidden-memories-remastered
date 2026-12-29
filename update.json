@@ -1,12 +1,19 @@
 {
-  "version": "4.0.0",
-  "url": "https://raw.githubusercontent.com/Kyuno97/forbidden-memories-remastered/main/Forbidden-Memories-Remastered-4.0.0.zip",
+  "version": "4.7.0",
+  "url": "https://raw.githubusercontent.com/Kyuno97/forbidden-memories-remastered/main/Forbidden-Memories-Remastered-4.7.0.zip",
   "notes": [
-    "Läuft jetzt allein: Modus, Kampagne, Startdeck, Card Shop, Packs und alle Regeln stecken in dieser Mod. Die Mod „Forbidden Memories“ kannst du entfernen.",
-    "Übernahme: Ist die andere Mod entfernt, bietet das Hauptmenü beim nächsten Start an, deinen Spielstand zu übernehmen. Der alte Stand bleibt unverändert liegen.",
-    "Zwölf neue Pack-Bilder als Folienbeutel mit Szenen aus Forbidden Memories.",
-    "„New Run“ startet immer ein Forbidden-Memories-Spiel. Laufende normale Runs bleiben erhalten.",
-    "Vor Boss-Duellen fehlt der Knopf REROLL: Der Gegner steht in dieser Kampagne fest."
+    "Gewählte Handkarten: Die Nummer sitzt fest an der Karte und geht mit ihr hoch, statt ihr hinterherzulaufen. Die weiße Umrandung hinter der Karte ist weg.",
+    "In der Handansicht spielst du zuerst mindestens eine Karte. Erst danach kannst du kämpfen, Monster drehen oder den Zug beenden, wie im Original.",
+    "Die Handkarten liegen bei jeder Fenstergröße nebeneinander und überdecken sich nicht mehr.",
+    "Der Sprecher sagt bei Seto nur noch „Seto“.",
+    "Neu gezogene Handkarten erscheinen sofort im Stil des Originals, nicht mehr kurz im alten Design.",
+    "Das Duel log lässt technische Zeilen weg und nennt den gewählten Schutzstern beim Namen.",
+    "Auf Deutsch sind Kartenladen und Charakterauswahl ganz übersetzt, und die Kartenvorschau zeigt nach dem Fortsetzen sofort Typ und Schutzsterne.",
+    "Duel log, Surrender, Send a Flag, die Auswahl der Spielstände und die Musikauswahl haben jetzt den Goldstil von Options und Settings.",
+    "In den Settings im Duell fehlen die Duel Looks, sie hatten hier keine Wirkung.",
+    "Mauszeiger im Duell wie im Original: ein roter, sich drehender Pfeil. Unter der Maus bekommt ein Feld den Rahmen mit Fadenkreuz, bei eigenen Monstern zeigen wandernde Pfeile, dass ein Klick sie dreht. Beim Angriff erscheint der orange Zielrahmen, greift der Gegner an, sind die Rahmen blau und weiß.",
+    "Startfilm wie im Original: Auge, Schriftzeichen und „Yu-Gi-Oh!“ schlagen vor der Mauer ein, ein Funke schreibt „Forbidden Memories Remastered“ in die Flammen. Jede Taste überspringt ihn. Nach 50 Sekunden im Titelbild läuft er noch einmal.",
+    "Titelbild und Hauptmenü: neues, größeres Logo mit rissigem Schriftzug. „Forbidden Memories“ lodert, das Logo bleibt beim Öffnen des Menüs an seinem Platz, und die Tafeln fliegen von links und rechts herein."
   ],
-  "sha256": "d6c74e0bc5a885454933f964818ab14f3800adfa424b7afb604aabe7147ec814"
+  "sha256": "7b6b631364367da2abaf176575061fc5f21c7df1f58705374fae2f696a7a90d2"
 }

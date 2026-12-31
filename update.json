@@ -1,9 +1,16 @@
 {
-  "version": "4.8.1",
-  "url": "https://raw.githubusercontent.com/Kyuno97/forbidden-memories-remastered/main/Forbidden-Memories-Remastered-4.8.1.zip",
+  "version": "5.0.2",
+  "url": "https://raw.githubusercontent.com/Kyuno97/forbidden-memories-remastered/main/Forbidden-Memories-Remastered-5.0.2.zip",
   "notes": [
-    "Behoben: Seit Spielversion 0.2.72 fehlte bei jedem Angriff die Kampfszene. Sie läuft wieder, bei dir und beim Gegner.",
-    "Neue Effekte von Spielversion 0.2.72, die nicht zu Forbidden Memories passen, bleiben aus: Sechseck-Vorhang zwischen den Seiten, Licht auf gedrückten Knöpfen und der Ritualkreis."
+    "Deck-Check: Er rechnet jetzt die ersten fünf Züge gegen deinen nächsten Gegner durch, mit Nachziehen, Fusionen und Ausrüstungen. Oben steht, wie oft dein stärkstes Monster dabei mithält. So kommen vor späten Duellen Ausrüstungen und Karten ins Deck, die mit wenigen Partnern fusionieren.",
+    "Classic: Die Frage „Vorher speichern?“ kommt jetzt erst, wenn du den Boss anklickst oder seine Szene zu Ende ist, nicht mehr schon bei „Next Duel“.",
+    "Classic: Vor Duell 6, 15 und 27 fragt das Spiel, ob du speichern willst, wenn seit dem letzten Speichern etwas Neues dazugekommen ist.",
+    "Vor deinem ersten Lauf in Roguelike und vor dem ersten in Classic erklärt je ein Fenster kurz die Regeln. „How to Play“ nennt jetzt beide Modi.",
+    "In Classic zeigt ein gelber Pfeil in der Leiste „Victories“, vor welchem Duell du zuletzt gespeichert hast. Dorthin kommst du nach einer Niederlage zurück.",
+    "Behoben: Nach jedem Free Duel und nach jedem Blick in die Library blieb Bildspeicher belegt, das Spiel wurde mit der Zeit träger. Dazu eine Vorsorge gegen ein Hängenbleiben beim Ausspielen einer Karte.",
+    "Neu: Classic. New Game fragt nach dem Modus. In Classic speicherst du zwischen den Duellen, eine Niederlage führt zum Speicherpunkt zurück. Free Duels ohne Grenze, je Sieg eine Karte, kein Speichern in den letzten sechs Duellen. Nach Nitemare geht es mit Laden und Free Duel weiter.",
+    "Neu: Nach dem ersten Duell gegen Seto kommen die neun Turnierkämpfe des Originals: Rex Raptor, Weevil, Mai, Keith, Shadi, Yami Bakura, Pegasus, Isis und Kaiba. Mit ihren Decks, der Szene im Stadion, elf neuen Packs und mit Klangdatei auch der Turniermusik.",
+    "Die Kampagne hat jetzt 32 Duelle und beginnt mit Teana, Simon ist der Gegner im Tutorial. Läufe aus älteren Versionen passen nicht mehr zur neuen Reihenfolge, bitte neu beginnen."
   ],
-  "sha256": "ca554592bdf4b82bccd275a91067572ed402b1aba1e2a00ebaafa781562946a1"
+  "sha256": "b3415ab01df4af1e15beab00454822b62de328f713e00eba4e5cfd624f96dd01"
 }
